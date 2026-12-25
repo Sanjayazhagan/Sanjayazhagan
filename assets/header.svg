@@ -61,6 +61,6 @@
       <animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.7500;0.8313;0.9500;0.9812;1" values="104;104;587;587;104;104"/>
       <animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.7500;0.7501;0.9906;0.9907;1" values="0;0;1;1;0;0"/>
     </rect>
-    <text x="72" y="268" class="sub" style="font-size:17px;fill:#8b98a9">AI Systems Intern @ Montra Electric  ·  Full-Stack Intern @ DM8  ·  Smart India Hackathon college-round winner</text>
+    <text x="72" y="268" class="sub" style="font-size:17px;fill:#8b98a9">AI Systems Intern @ Montra Electric  ·  Full-Stack Intern @ DM8  ·  SIH college-round winner</text>
   </g>
 </svg>
