@@ -28,15 +28,32 @@
 
 - PII is scrubbed at an Express gateway **before** any model sees the document
 - LangGraph map-reduce: a supervisor fans clauses out to parallel LLM workers with exponential backoff, then a reviewer writes the summary
-- Self-hosted on Azure with Docker and Nginx
+- Redis job queue, GitHub Actions CI/CD to a self-hosted Azure VM behind Nginx
 
-`TypeScript` `FastAPI` `LangGraph` `React` `PostgreSQL` `Redis`
+`TypeScript` `FastAPI` `LangGraph` `React` `PostgreSQL` `Redis` `Docker`
 
 <a href="https://sanjayazhagan.tech/veri-law/"><img src="https://img.shields.io/badge/Live_demo-7EE7C7?style=flat-square&logo=googlechrome&logoColor=0B1D3A" alt="Live demo"/></a>
 <a href="https://www.youtube.com/watch?v=4te5t5ihVNs"><img src="https://img.shields.io/badge/Video-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Video"/></a>
-<a href="https://github.com/Sanjayazhagan/VeriLaw-AI"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
 
 </td>
+<td width="50%" valign="top">
+
+### 🏛️ Dakiya · Forge '26
+**An AI agent that applies for government scholarships for students, in their own language.**
+
+- A LangGraph agent finds the schemes a student qualifies for, quoting the official rule, then fills the form in a real browser with Playwright
+- 12 languages by voice or text over Telegram; Aadhaar and bank numbers are blacked out on certificate photos, and the student presses Submit, never the AI
+- I built the agent core, the LangGraph flow and the Telegram channel (team of 3)
+
+`Python` `FastAPI` `LangGraph` `Playwright` `Docker` `Railway`
+
+<a href="https://t.me/Dakiya_seva_bot"><img src="https://img.shields.io/badge/Try_the_bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Try the bot"/></a>
+<a href="https://youtube.com/shorts/9FOum4HH87M"><img src="https://img.shields.io/badge/Video-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Video"/></a>
+<a href="https://github.com/Sanjayazhagan/next-wave"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎮 Legion of Minds
@@ -48,11 +65,9 @@
 
 `Rust` `PPO` `Axum` `PostgreSQL` `OpenGL` `Docker`
 
-<a href="https://github.com/Sanjayazhagan/Legion-of-Minds"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
+<a href="https://github.com/Sanjayazhagan/legion-of-minds"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧮 RLAIF with GRPO
@@ -66,25 +81,14 @@
 <a href="https://www.kaggle.com/code/sanjayazhagan/notebookcd87299d49"><img src="https://img.shields.io/badge/Kaggle_notebook-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle notebook"/></a>
 
 </td>
-<td width="50%" valign="top">
-
-### 📡 SmartScan · SIH 2026
-**A radio-band scheduler for electronic-warfare receivers (team project).**
-
-- I built the benchmark on the Alan Turing Institute radar dataset
-- Won **222 of 250 missions** against UCB1 and Thompson sampling, with ~9× fewer band switches
-
-`Python` `NumPy` `NMF` `Multi-armed bandits`
-
-<a href="https://github.com/Sanjayazhagan/Smart_scan"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
-
-</td>
 </tr>
 </table>
 
 <details>
 <summary><b>More projects</b></summary>
 <br/>
+
+**[SmartScan · SIH 2026](https://github.com/Sanjayazhagan/Smart_scan)**: a radio-band scheduler for electronic-warfare receivers (team project). I built the benchmark on the Alan Turing Institute radar dataset; it won 222 of 250 missions against UCB1 and Thompson sampling with about 9× fewer band switches. Pure NumPy.
 
 **[StudySphere](https://github.com/Sanjayazhagan/Study-Sphere)**: a notes-sharing platform built at the Vashist Hackathon. An AI grades uploaded notes and rewards good contributions with tokens, which members spend on RAG queries over the shared notes. Built with Node.js, PostgreSQL, Pinecone and LangChain.
 

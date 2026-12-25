@@ -54,11 +54,11 @@
       <animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5000;0.5001;0.7406;0.7407;1" values="0;0;1;1;0;0"/>
     </rect>
     <clipPath id="tc3"><rect x="104" y="176" height="42" width="0">
-      <animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.7500;0.8313;0.9500;0.9812;1" values="0;0;452;452;0;0"/>
+      <animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.7500;0.8313;0.9500;0.9812;1" values="0;0;483;483;0;0"/>
     </rect></clipPath>
-    <text x="104" y="206" clip-path="url(#tc3)" class="typed" textLength="452" lengthAdjust="spacingAndGlyphs">full-stack products that ship</text>
+    <text x="104" y="206" clip-path="url(#tc3)" class="typed" textLength="483" lengthAdjust="spacingAndGlyphs">applied AI, deployed end to end</text>
     <rect class="cursor" y="182" width="3" height="30" x="104" opacity="0">
-      <animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.7500;0.8313;0.9500;0.9812;1" values="104;104;556;556;104;104"/>
+      <animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.7500;0.8313;0.9500;0.9812;1" values="104;104;587;587;104;104"/>
       <animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.7500;0.7501;0.9906;0.9907;1" values="0;0;1;1;0;0"/>
     </rect>
     <text x="72" y="268" class="sub" style="font-size:17px;fill:#8b98a9">AI Systems Intern @ Montra Electric  ·  Full-Stack Intern @ DM8  ·  SIH finalist 2025, 2026</text>
